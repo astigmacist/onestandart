@@ -1,6 +1,6 @@
 # Публикация One Standart
 
-Опубликована версия 0.5.0 — 5 декабря 2026, Hoster.kz, VPS 89.126.198.213.
+Опубликована версия 0.5.1 — 5 декабря 2026, Hoster.kz, VPS 89.126.198.213.
 
 - Лендинг: https://one.ctandart.kz/
 - Приложение: https://one.ctandart.kz/app/
@@ -10,7 +10,7 @@
 
 ## Размещение
 
-Статические файлы находятся в `/opt/one-standart/www/releases/v0.5.0-617c5f2f1627`; ссылка `/opt/one-standart/www/current` указывает на выпуск. Контейнер `one-standart-web` читает этот каталог без права записи, работает без root и без опубликованных портов. Его отдельная внутренняя сеть — `one-standart-net`.
+Статические файлы находятся в `/opt/one-standart/www/releases/v0.5.1-302159cad1e7`; ссылка `/opt/one-standart/www/current` указывает на выпуск. Контейнер `one-standart-web` читает этот каталог без права записи, работает без root и без опубликованных портов. Его отдельная внутренняя сеть — `one-standart-net`.
 
 Общий Caddy `ctandart-erp-edge-1` направляет только `one.ctandart.kz` в `one-standart-web:8080`. Новый блок добавлен в конец действующего bind-файла `/opt/ctandart/releases/20261103T141500Z/infra/Caddyfile`. Исходные блоки ERP и Qaz побайтно сохранены. Caddy получил конфигурацию через validate/reload; существующие контейнеры не перезапускались. HTTPS обслуживается общим Caddy.
 
@@ -29,3 +29,5 @@ ERP, его `/api/v1/health/ready` и Qaz возвращали 200 до и по�
 Резервная копия общего конфига перед добавлением сайта: `/opt/one-standart/backups/Caddyfile.before`. Сведения о развертывании: `/opt/one-standart/deployment.json`. Скрипты размещены в `ops/deployment`; подробная проверка сохранена в workspace INNOFEST, каталоге `deploy-one-standart`. `deploy-caddy.py` рассчитан только на первую установку. Старый `deploy.py` для nginx к этому VPS не применять.
 
 Выпуск 0.5 опубликован через `ops/deployment/update-static.py`. Выпуск 0.4 сохранён для отката. Конфигурация Caddy не изменялась, контейнеры не перезапускались; ID и StartedAt всех действующих контейнеров совпали до/после. SHA-256 архива: `617c5f2f1627e02b02f3c3d53f036f6f35065036fa8ba79413c60f903b256efa`. Подробная проверка на сервере — `/opt/one-standart/verification-0.5.json`.
+
+Выпуск 0.5.1 меняет регистр текста на первом экране и центрирует навигацию. Опубликован через `ops/deployment/update-static.py`; предыдущий выпуск 0.5 сохранён для отката. Архив: SHA-256 `302159cad1e79408b0859076c81391966733f9f62da344bec18a186e6c5e1bcb`, 26 файлов. Сверка опубликованных файлов прошла; существующие контейнеры не менялись, ERP и Qaz ответили HTTP 200. Отчёт на сервере: `/opt/one-standart/verification-0.5.1.json`.

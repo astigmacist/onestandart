@@ -28,7 +28,7 @@ npm start
 npm run build:portable
 ```
 
-Загрузите **содержимое** `dist-portable/` в корень отдельного HTTPS-сайта. Готовый архив — `releases/One-Standart-Web-v0.4.zip`. Внутри есть `index.html`, `app/index.html`, `demo/index.html`, service worker, иконки, шрифты и ресурсы приложения. Путь установки рассчитан на корень домена, а не подкаталог.
+Загрузите **содержимое** `dist-portable/` в корень отдельного HTTPS-сайта. Готовый архив — `releases/One-Standart-Web-v0.5.1.zip`. Внутри есть `index.html`, `app/index.html`, `demo/index.html`, service worker, иконки, шрифты и ресурсы приложения. Путь установки рассчитан на корень домена, а не подкаталог.
 
 Для установки откройте сайт в браузере телефона:
 

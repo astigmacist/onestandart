@@ -114,3 +114,10 @@
 @media(min-width:1700px){.os-landing .lp-hero-copy{margin-top:40px}.os-landing .lp-product-perspective{top:475px}.os-landing .lp-hero{min-height:1100px}}
 @media(max-width:900px){.os-landing .lp-hero-copy{margin-top:28px}.os-landing .lp-hero-copy h1{font-size:clamp(38px,6.5vw,60px)}.os-landing .lp-product-perspective{top:420px}}
 @media(max-width:600px){.os-landing .lp-hero{min-height:0}.os-landing .lp-hero-copy{margin-top:18px}.os-landing .lp-hero-copy h1{font-size:clamp(31px,8vw,46px);line-height:1.16;letter-spacing:-.04em}.os-landing .lp-product-perspective{top:auto}.os-landing .lp-section-heading h2,.os-landing .lp-roles h2,.os-landing .lp-download h2{font-size:clamp(29px,7.5vw,42px);line-height:1.18}}
+
+/* Keep the presentation links centered between the brand and product action. */
+@media(min-width:901px){
+ .os-landing .lp-nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:24px}
+ .os-landing .lp-nav nav{justify-self:center}
+ .os-landing .lp-nav-app{justify-self:end;margin-left:0}
+}

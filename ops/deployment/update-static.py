@@ -71,5 +71,5 @@ except Exception:
     switch(previous)
     raise
 result = {'version':manifest['version'],'release':str(release),'previous':previous,'sha256':manifest['sha256'],'verifiedFiles':manifest['files'],'containersUnchanged':True,'otherServices':'HTTP 200'}
-(root/'verification-0.5.json').write_text(json.dumps(result,indent=2))
+(root/f"verification-{manifest['version']}.json").write_text(json.dumps(result,indent=2))
 print(json.dumps(result))
