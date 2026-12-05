@@ -1,0 +1,46 @@
+{
+  "name": "one-standart",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build --config apps/web/vite.config.ts && node scripts/build-pwa.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test apps/api/tests/*.test.ts tests/*.test.ts",
+    "start": "node --import tsx apps/api/src/server.ts",
+    "docs": "python3 scripts/build-docs.py",
+    "build:web": "vite build --config apps/web/vite.config.ts && node scripts/build-pwa.mjs",
+    "build:portable": "vite build --mode portable --config apps/web/vite.config.ts --outDir ../../dist-portable && node scripts/build-pwa.mjs ../dist-portable",
+    "mobile:sync": "npm run build:portable && node scripts/prepare-native.mjs && cap sync",
+    "mobile:android": "npm run mobile:sync && cap open android",
+    "mobile:ios": "npm run mobile:sync && cap open ios",
+    "seed:portable": "node --import tsx scripts/generate-portable-seed.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.0.0",
+    "leaflet": "1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/android": "8.6.3",
+    "@capacitor/ios": "8.6.3",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^8.4.1",
+    "@capacitor/cli": "8.6.3"
+  }
+}

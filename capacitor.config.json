@@ -1,0 +1,8 @@
+{
+  "appId": "kz.onestandart.app",
+  "appName": "One Standart",
+  "webDir": "dist-mobile",
+  "backgroundColor": "#1B48E8",
+  "android": { "backgroundColor": "#F7F8FC" },
+  "ios": { "contentInset": "automatic", "backgroundColor": "#F7F8FC" }
+}

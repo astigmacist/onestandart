@@ -1,0 +1,53 @@
+.app-shell .module-spotlight{
+ min-width:0;
+ padding:0;
+ border:1px solid var(--line);
+ border-radius:5px;
+ background:#fff;
+}
+.app-shell .module-spotlight:focus-within{border-color:#a5b9ef}
+.app-shell .module-spotlight .ecosystem-card{
+ width:100%;
+ height:100%;
+ border:0;
+ border-radius:inherit;
+ background:transparent;
+ transform:none;
+}
+.app-shell .module-spotlight .ecosystem-card:hover{transform:none}
+.module-spotlight .module-card-footer{flex-wrap:wrap}
+.plan-filters{
+ display:grid;
+ grid-template-columns:minmax(180px,1fr) minmax(130px,200px) minmax(150px,180px) auto;
+ align-items:center;
+ gap:10px;
+ margin-bottom:20px;
+}
+.plan-filters .search-box{min-width:0;width:100%}
+.plan-filters .search-box input{min-width:0;width:100%}
+.plan-filter{display:block;min-width:0}
+.plan-filter select{
+ width:100%;
+ min-height:44px;
+ border:1px solid #dbe3f0;
+ border-radius:4px;
+ padding:10px 9px;
+ background:#fff;
+ color:#536e9b;
+ font:inherit;
+ font-size:14px;
+ cursor:pointer;
+}
+.plan-reset{justify-self:start}
+.plan-card .task-assignee>span{min-width:0;overflow-wrap:anywhere}
+.plan-card .plan-task{color:#405a81;text-align:left}
+.plan-card .plan-task:hover>span:first-child{text-decoration:underline;text-underline-offset:3px}
+.asset-plan-task>span:first-of-type{min-width:0;flex:1;overflow-wrap:anywhere}
+.asset-plan-task .badge{flex-shrink:0}
+@media(max-width:760px){
+ .plan-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .plan-filters .search-box{grid-column:1/-1}
+ .plan-filter select{font-size:14px}
+ .plan-filters .search-box input{font-size:16px}
+ .plan-reset{grid-column:1/-1}
+}

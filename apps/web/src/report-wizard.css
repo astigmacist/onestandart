@@ -1,0 +1,36 @@
+.report-wizard { min-width: 0; }
+.report-wizard .os-stepper {
+  --os-stepper-ink: #17273e !important;
+  --os-stepper-muted: #647086 !important;
+  --os-stepper-well: #f2f5fa !important;
+  --os-stepper-tile: #fff !important;
+  --os-stepper-tile-shadow: 0 1px 3px #182d5510 !important;
+}
+.report-wizard .os-stepper__body { padding-top: 24px; }
+.report-wizard .os-stepper__segment { flex: 1 1 0; }
+.report-wizard .os-stepper__badge[data-status='active'] { color: #1b48e8; box-shadow: inset 0 0 0 1.5px #1b48e8; }
+.report-wizard .os-stepper__title[data-status='active'] { color: #1b48e8; }
+.report-wizard-heading { font-size: 18px; line-height: 1.35; letter-spacing: -.3px; margin: 0 0 20px; font-weight: 650; outline: none; }
+.report-wizard .report-step-fields { border: 0; margin: 0; padding: 0; min-width: 0; }
+.report-wizard .field-hint { margin: -2px 0 0; line-height: 1.5; align-items: flex-start; }
+.report-wizard .field-hint svg { flex: none; margin-top: 3px; }
+.report-wizard .form-error { margin: 18px 0 0; }
+.report-wizard-actions { display: flex; justify-content: space-between; gap: 12px; padding-top: 24px; }
+.report-wizard-actions .button { min-height: 44px; }
+.report-wizard .report-review-section { padding: 0 0 20px; margin: 0 0 18px; border-bottom: 1px solid #e7ecf3; }
+.report-wizard .report-review-section:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+.report-wizard .report-review-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.report-wizard .report-review-heading h4 { margin: 0; font-size: 14px; font-weight: 650; }
+.report-wizard .report-review-heading .text-button { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; }
+.report-wizard .report-review-details { margin: 0; display: grid; gap: 13px; }
+.report-wizard .report-review-details div { display: grid; gap: 4px; min-width: 0; }
+.report-wizard .report-review-details dt { color: #647086; font-size: 12px; }
+.report-wizard .report-review-details dd { margin: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.report-wizard .report-review-description { white-space: pre-wrap; }
+@media (max-width: 480px) {
+  .report-wizard .os-stepper__segment { padding-inline: 6px; gap: 5px; }
+  .report-wizard .os-stepper__title { font-size: 12px; }
+  .report-wizard .os-stepper__body { padding-top: 20px; }
+  .report-wizard-actions { gap: 8px; }
+  .report-wizard-actions .button { padding-inline: 12px; font-size: 13px; }
+}

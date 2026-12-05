@@ -1,0 +1,57 @@
+/* React Bits adaptation. Copyright (c) 2026 David Haz; see LICENSE.react-bits.md. */
+.os-spotlight-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 0;
+  border-radius: 20px;
+  background-color: var(--os-spotlight-card-surface);
+  box-shadow: var(--os-spotlight-card-shadow);
+}
+
+.os-spotlight-card__light,
+.os-spotlight-card__grain,
+.os-spotlight-card__border,
+.os-spotlight-card__edge {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.os-spotlight-card__light,
+.os-spotlight-card__grain {
+  z-index: -1;
+  opacity: 0;
+}
+
+.os-spotlight-card__grain {
+  background-size: 160px 160px;
+  mix-blend-mode: overlay;
+}
+
+.os-spotlight-card__border,
+.os-spotlight-card__edge {
+  z-index: 1;
+  padding: 1px;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+
+.os-spotlight-card__border {
+  background: var(--os-spotlight-card-border);
+}
+
+.os-spotlight-card__edge {
+  opacity: 0;
+}
+
+.os-spotlight-card:focus-within { outline: 2px solid #1b48e8; outline-offset: 3px; }
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .os-spotlight-card__light, .os-spotlight-card__grain, .os-spotlight-card__edge { display: none; }
+}

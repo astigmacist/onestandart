@@ -1,0 +1,10 @@
+{
+  "domain": "one.ctandart.kz",
+  "version": "0.4.0",
+  "archive": "One-Standart-Web-v0.4.zip",
+  "sha256": "bbba0e0baeb44115785a199da742dfc03df6f2a0579805819642ace08244e9b4",
+  "files": 21,
+  "mode": "portable",
+  "storage": "browser localStorage",
+  "source": "One Standart/releases/One-Standart-Web-v0.4.zip"
+}

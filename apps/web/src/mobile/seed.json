@@ -1,0 +1,1088 @@
+{
+  "mode": "demo",
+  "services": [
+    {
+      "id": "waste",
+      "name": "Вывоз мусора",
+      "group": "Благоустройство"
+    },
+    {
+      "id": "cleaning",
+      "name": "Уборка улиц",
+      "group": "Благоустройство"
+    },
+    {
+      "id": "lighting",
+      "name": "Уличное освещение",
+      "group": "Инфраструктура"
+    },
+    {
+      "id": "roads",
+      "name": "Дороги и тротуары",
+      "group": "Инфраструктура"
+    },
+    {
+      "id": "greenery",
+      "name": "Озеленение",
+      "group": "Благоустройство"
+    },
+    {
+      "id": "amenities",
+      "name": "Дворы и парки",
+      "group": "Благоустройство"
+    },
+    {
+      "id": "water",
+      "name": "Водоснабжение и канализация",
+      "group": "Инфраструктура"
+    },
+    {
+      "id": "drainage",
+      "name": "Арыки и водоотведение",
+      "group": "Инфраструктура"
+    },
+    {
+      "id": "heating",
+      "name": "Тепловые сети",
+      "group": "Инфраструктура"
+    },
+    {
+      "id": "housing",
+      "name": "Содержание домов",
+      "group": "Инфраструктура"
+    },
+    {
+      "id": "transport",
+      "name": "Общественный транспорт",
+      "group": "Мобильность"
+    },
+    {
+      "id": "traffic",
+      "name": "Светофоры и знаки",
+      "group": "Мобильность"
+    }
+  ],
+  "reports": [
+    {
+      "title": "Шамдар жанбай тұр",
+      "description": "Осы жерде көше шамдары жанбайды, кешке жарық жоқ.",
+      "address": "Учебный объект 3, Кызылорда",
+      "lat": 44.847,
+      "lng": 65.5052,
+      "service": "lighting",
+      "id": "report-new-3",
+      "createdAt": "2026-12-05T02:28:19.950Z",
+      "status": "new",
+      "incidentId": null,
+      "analysis": {
+        "provider": "rules",
+        "service": "lighting",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «шам», «жарық» соответствуют категории «Уличное освещение». Решение подтверждает оператор.",
+        "duplicates": [
+          {
+            "incidentId": "incident-3",
+            "score": 0.92,
+            "reason": "Та же категория, расстояние около 27 м, событие за последние 72 часа. Содержание и адрес должен проверить оператор."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Арық бітеліп қалды",
+      "description": "Мектепке жақын арықта су жиналып тұр. Арықты тексеріңіз.",
+      "address": "Учебный объект 8, Кызылорда",
+      "lat": 44.8564,
+      "lng": 65.5142,
+      "service": "drainage",
+      "id": "report-new-2",
+      "createdAt": "2026-12-05T02:40:19.950Z",
+      "status": "new",
+      "incidentId": null,
+      "analysis": {
+        "provider": "rules",
+        "service": "drainage",
+        "priority": "high",
+        "reason": "Демо-анализ по правилам: слова «арық» соответствуют категории «Арыки и водоотведение». Решение подтверждает оператор.",
+        "duplicates": [
+          {
+            "incidentId": "incident-8",
+            "score": 0.93,
+            "reason": "Та же категория, расстояние около 19 м, событие за последние 72 часа. Содержание и адрес должен проверить оператор."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Контейнер снова переполнен",
+      "description": "Возле учебной площадки скопился мусор, нужен вывоз.",
+      "address": "Учебный объект 1, Кызылорда",
+      "lat": 44.8432,
+      "lng": 65.4871,
+      "service": "waste",
+      "id": "report-new-1",
+      "createdAt": "2026-12-05T02:52:19.950Z",
+      "status": "new",
+      "incidentId": null,
+      "analysis": {
+        "provider": "rules",
+        "service": "waste",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «мусор», «контейнер» соответствуют категории «Вывоз мусора». Решение подтверждает оператор.",
+        "duplicates": [
+          {
+            "incidentId": "incident-1",
+            "score": 0.92,
+            "reason": "Та же категория, расстояние около 24 м, событие за последние 72 часа. Содержание и адрес должен проверить оператор."
+          }
+        ]
+      }
+    },
+    {
+      "id": "report-8",
+      "title": "Засор арыка возле перехода",
+      "description": "Учебная ситуация: засор арыка возле перехода. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 8, Кызылорда",
+      "lat": 44.856300000000005,
+      "lng": 65.514,
+      "service": "drainage",
+      "status": "linked",
+      "incidentId": "incident-8",
+      "createdAt": "2026-12-04T17:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "drainage",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «арык» соответствуют категории «Арыки и водоотведение». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-7",
+      "title": "Сообщение об утечке воды",
+      "description": "Учебная ситуация: сообщение об утечке воды. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 7, Кызылорда",
+      "lat": 44.854400000000005,
+      "lng": 65.505,
+      "service": "water",
+      "status": "linked",
+      "incidentId": "incident-7",
+      "createdAt": "2026-12-04T18:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "water",
+        "priority": "high",
+        "reason": "Демо-анализ по правилам: слова «утечк» соответствуют категории «Водоснабжение и канализация». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-6",
+      "title": "Повреждена скамейка",
+      "description": "Учебная ситуация: повреждена скамейка. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 6, Кызылорда",
+      "lat": 44.852500000000006,
+      "lng": 65.496,
+      "service": "amenities",
+      "status": "linked",
+      "incidentId": "incident-6",
+      "createdAt": "2026-12-04T19:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "amenities",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «скамей» соответствуют категории «Дворы и парки». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-5",
+      "title": "Требуется полив деревьев",
+      "description": "Учебная ситуация: требуется полив деревьев. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 5, Кызылорда",
+      "lat": 44.8506,
+      "lng": 65.487,
+      "service": "greenery",
+      "status": "linked",
+      "incidentId": "incident-5",
+      "createdAt": "2026-12-04T20:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "greenery",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «дерев», «полив» соответствуют категории «Озеленение». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-4",
+      "title": "Повреждение тротуара",
+      "description": "Учебная ситуация: повреждение тротуара. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 4, Кызылорда",
+      "lat": 44.8487,
+      "lng": 65.514,
+      "service": "roads",
+      "status": "linked",
+      "incidentId": "incident-4",
+      "createdAt": "2026-12-04T21:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "roads",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «тротуар» соответствуют категории «Дороги и тротуары». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-3",
+      "title": "Не работают три фонаря",
+      "description": "Учебная ситуация: не работают три фонаря. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 3, Кызылорда",
+      "lat": 44.8468,
+      "lng": 65.505,
+      "service": "lighting",
+      "status": "linked",
+      "incidentId": "incident-3",
+      "createdAt": "2026-12-04T22:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "lighting",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «фонар» соответствуют категории «Уличное освещение». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-2",
+      "title": "Уборка пешеходной аллеи",
+      "description": "Учебная ситуация: уборка пешеходной аллеи. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 2, Кызылорда",
+      "lat": 44.8449,
+      "lng": 65.496,
+      "service": "cleaning",
+      "status": "linked",
+      "incidentId": "incident-2",
+      "createdAt": "2026-12-04T23:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "cleaning",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «уборк» соответствуют категории «Уборка улиц». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    },
+    {
+      "id": "report-1",
+      "title": "Переполнены контейнеры",
+      "description": "Учебная ситуация: переполнены контейнеры. Данные созданы для демонстрации и не являются реальным обращением.",
+      "address": "Учебный объект 1, Кызылорда",
+      "lat": 44.843,
+      "lng": 65.487,
+      "service": "waste",
+      "status": "linked",
+      "incidentId": "incident-1",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "analysis": {
+        "provider": "rules",
+        "service": "waste",
+        "priority": "normal",
+        "reason": "Демо-анализ по правилам: слова «контейнер» соответствуют категории «Вывоз мусора». Решение подтверждает оператор.",
+        "duplicates": []
+      }
+    }
+  ],
+  "incidents": [
+    {
+      "id": "incident-8",
+      "title": "Засор арыка возле перехода",
+      "description": "Учебная ситуация: засор арыка возле перехода. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "drainage",
+      "address": "Учебный объект 8, Кызылорда",
+      "lat": 44.856300000000005,
+      "lng": 65.514,
+      "priority": "high",
+      "status": "open",
+      "assetId": "asset-8",
+      "createdAt": "2026-12-04T17:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-7",
+      "title": "Сообщение об утечке воды",
+      "description": "Учебная ситуация: сообщение об утечке воды. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "water",
+      "address": "Учебный объект 7, Кызылорда",
+      "lat": 44.854400000000005,
+      "lng": 65.505,
+      "priority": "normal",
+      "status": "open",
+      "assetId": "asset-7",
+      "createdAt": "2026-12-04T18:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-6",
+      "title": "Повреждена скамейка",
+      "description": "Учебная ситуация: повреждена скамейка. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "amenities",
+      "address": "Учебный объект 6, Кызылорда",
+      "lat": 44.852500000000006,
+      "lng": 65.496,
+      "priority": "normal",
+      "status": "open",
+      "assetId": "asset-6",
+      "createdAt": "2026-12-04T19:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-5",
+      "title": "Требуется полив деревьев",
+      "description": "Учебная ситуация: требуется полив деревьев. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "greenery",
+      "address": "Учебный объект 5, Кызылорда",
+      "lat": 44.8506,
+      "lng": 65.487,
+      "priority": "normal",
+      "status": "open",
+      "assetId": "asset-5",
+      "createdAt": "2026-12-04T20:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-4",
+      "title": "Повреждение тротуара",
+      "description": "Учебная ситуация: повреждение тротуара. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "roads",
+      "address": "Учебный объект 4, Кызылорда",
+      "lat": 44.8487,
+      "lng": 65.514,
+      "priority": "normal",
+      "status": "resolved",
+      "assetId": "asset-4",
+      "createdAt": "2026-12-04T21:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-3",
+      "title": "Не работают три фонаря",
+      "description": "Учебная ситуация: не работают три фонаря. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "lighting",
+      "address": "Учебный объект 3, Кызылорда",
+      "lat": 44.8468,
+      "lng": 65.505,
+      "priority": "high",
+      "status": "open",
+      "assetId": "asset-3",
+      "createdAt": "2026-12-04T22:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-2",
+      "title": "Уборка пешеходной аллеи",
+      "description": "Учебная ситуация: уборка пешеходной аллеи. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "cleaning",
+      "address": "Учебный объект 2, Кызылорда",
+      "lat": 44.8449,
+      "lng": 65.496,
+      "priority": "normal",
+      "status": "open",
+      "assetId": "asset-2",
+      "createdAt": "2026-12-04T23:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "incident-1",
+      "title": "Переполнены контейнеры",
+      "description": "Учебная ситуация: переполнены контейнеры. Данные созданы для демонстрации и не являются реальным обращением.",
+      "service": "waste",
+      "address": "Учебный объект 1, Кызылорда",
+      "lat": 44.843,
+      "lng": 65.487,
+      "priority": "normal",
+      "status": "open",
+      "assetId": "asset-1",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-6",
+      "incidentId": "incident-6",
+      "title": "Повреждена скамейка",
+      "service": "amenities",
+      "assignee": "Бригада «Жарық»",
+      "status": "in_progress",
+      "completionNote": "",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "task-5",
+      "incidentId": "incident-5",
+      "title": "Требуется полив деревьев",
+      "service": "greenery",
+      "assignee": "Бригада «Қала»",
+      "status": "assigned",
+      "completionNote": "",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "task-4",
+      "incidentId": "incident-4",
+      "title": "Повреждение тротуара",
+      "service": "roads",
+      "assignee": "Бригада «Тазалық»",
+      "status": "closed",
+      "completionNote": "Учебный отчёт: работы завершены, объект проверен исполнителем.",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "task-3",
+      "incidentId": "incident-3",
+      "title": "Не работают три фонаря",
+      "service": "lighting",
+      "assignee": "Бригада «Жарық»",
+      "status": "review",
+      "completionNote": "Учебный отчёт: работы завершены, объект проверен исполнителем.",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "task-2",
+      "incidentId": "incident-2",
+      "title": "Уборка пешеходной аллеи",
+      "service": "cleaning",
+      "assignee": "Бригада «Қала»",
+      "status": "in_progress",
+      "completionNote": "",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "task-1",
+      "incidentId": "incident-1",
+      "title": "Переполнены контейнеры",
+      "service": "waste",
+      "assignee": "Бригада «Тазалық»",
+      "status": "assigned",
+      "completionNote": "",
+      "createdAt": "2026-12-05T00:52:19.950Z",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-12",
+      "name": "Светофор · 12",
+      "service": "traffic",
+      "address": "Учебный объект 12, Кызылорда",
+      "lat": 44.8639,
+      "lng": 65.514,
+      "status": "normal",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-11",
+      "name": "Автобусная остановка · 11",
+      "service": "transport",
+      "address": "Учебный объект 11, Кызылорда",
+      "lat": 44.862,
+      "lng": 65.505,
+      "status": "normal",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-10",
+      "name": "Жилой дом · 10",
+      "service": "housing",
+      "address": "Учебный объект 10, Кызылорда",
+      "lat": 44.8601,
+      "lng": 65.496,
+      "status": "normal",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-9",
+      "name": "Тепловой узел · 09",
+      "service": "heating",
+      "address": "Учебный объект 9, Кызылорда",
+      "lat": 44.858200000000004,
+      "lng": 65.487,
+      "status": "normal",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-8",
+      "name": "Арык · 08",
+      "service": "drainage",
+      "address": "Учебный объект 8, Кызылорда",
+      "lat": 44.856300000000005,
+      "lng": 65.514,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-7",
+      "name": "Водопроводный узел · 07",
+      "service": "water",
+      "address": "Учебный объект 7, Кызылорда",
+      "lat": 44.854400000000005,
+      "lng": 65.505,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-6",
+      "name": "Дворовая площадка · 06",
+      "service": "amenities",
+      "address": "Учебный объект 6, Кызылорда",
+      "lat": 44.852500000000006,
+      "lng": 65.496,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-5",
+      "name": "Сквер · 05",
+      "service": "greenery",
+      "address": "Учебный объект 5, Кызылорда",
+      "lat": 44.8506,
+      "lng": 65.487,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-4",
+      "name": "Участок дороги · 04",
+      "service": "roads",
+      "address": "Учебный объект 4, Кызылорда",
+      "lat": 44.8487,
+      "lng": 65.514,
+      "status": "normal",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-3",
+      "name": "Линия освещения · 03",
+      "service": "lighting",
+      "address": "Учебный объект 3, Кызылорда",
+      "lat": 44.8468,
+      "lng": 65.505,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-2",
+      "name": "Пешеходная аллея · 02",
+      "service": "cleaning",
+      "address": "Учебный объект 2, Кызылорда",
+      "lat": 44.8449,
+      "lng": 65.496,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    },
+    {
+      "id": "asset-1",
+      "name": "Контейнерная площадка · 01",
+      "service": "waste",
+      "address": "Учебный объект 1, Кызылорда",
+      "lat": 44.843,
+      "lng": 65.487,
+      "status": "attention",
+      "updatedAt": "2026-12-05T02:52:19.950Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "51c36b61-8b51-45fc-ac22-086db9287715",
+      "entityId": "ecosystem",
+      "action": "demo.ecosystem.seeded",
+      "actor": "manager",
+      "details": "Добавлены учебные связи модулей, зависимости объектов и план обслуживания.",
+      "createdAt": "2026-12-05T02:52:19.952Z"
+    },
+    {
+      "id": "c60cdf06-4125-4854-8380-ab67f2c259c0",
+      "entityId": "seed",
+      "action": "demo.seeded",
+      "actor": "manager",
+      "details": "Создан учебный набор. Объекты, обращения и бригады вымышлены.",
+      "createdAt": "2026-12-05T02:52:19.951Z"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-demo-construction",
+      "module": "construction",
+      "incidentId": "incident-6",
+      "assetId": "asset-6",
+      "title": "Осмотр и восстановление дворового оборудования",
+      "description": "Учебный дефект: осмотреть оборудование и принять результат ремонта через общий процесс заданий.",
+      "priority": "normal",
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.951Z",
+      "updatedAt": "2026-12-05T02:52:19.951Z"
+    },
+    {
+      "id": "case-demo-order",
+      "module": "order",
+      "incidentId": "incident-8",
+      "assetId": "asset-8",
+      "title": "Безопасный проход возле арыка",
+      "description": "Учебный осмотр: подтвердить опасное место, обозначить временный проход и связать действия с работами водоотведения.",
+      "priority": "high",
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.951Z",
+      "updatedAt": "2026-12-05T02:52:19.951Z"
+    },
+    {
+      "id": "case-demo-emergencies",
+      "module": "emergencies",
+      "incidentId": "incident-8",
+      "assetId": "asset-8",
+      "title": "Подтопление у пешеходного перехода",
+      "description": "Учебный сценарий: проверить водоотведение и обеспечить безопасный проход. Оповещения в реальные службы не отправляются.",
+      "priority": "high",
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.951Z",
+      "updatedAt": "2026-12-05T02:52:19.951Z"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "dependency-demo-3",
+      "fromAssetId": "asset-7",
+      "toAssetId": "asset-10",
+      "relation": "supplies",
+      "note": "Учебная связь водоснабжения жилого дома.",
+      "createdAt": "2026-12-05T02:52:19.951Z"
+    },
+    {
+      "id": "dependency-demo-2",
+      "fromAssetId": "asset-4",
+      "toAssetId": "asset-11",
+      "relation": "access",
+      "note": "Учебная связь: доступ к остановке проходит через участок дороги.",
+      "createdAt": "2026-12-05T02:52:19.951Z"
+    },
+    {
+      "id": "dependency-demo-1",
+      "fromAssetId": "asset-8",
+      "toAssetId": "asset-4",
+      "relation": "drains",
+      "note": "Учебная связь: состояние водоотведения связано с доступностью участка дороги.",
+      "createdAt": "2026-12-05T02:52:19.951Z"
+    }
+  ],
+  "observations": [],
+  "simulations": [],
+  "plans": [
+    {
+      "id": "plan-demo-heating",
+      "title": "Плановый осмотр теплового узла",
+      "assetId": "asset-9",
+      "service": "heating",
+      "assignee": "Учебная бригада «Жылу»",
+      "dueAt": "2026-12-05T01:52:19.952Z",
+      "intervalDays": 7,
+      "status": "active",
+      "lastTaskId": null,
+      "createdAt": "2026-12-05T02:52:19.951Z",
+      "updatedAt": "2026-12-05T02:52:19.951Z"
+    }
+  ],
+  "organizations": [
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "org-demo-city",
+      "name": "Учебная городская служба"
+    }
+  ],
+  "departments": [
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-traffic",
+      "organizationId": "org-demo-city",
+      "name": "Светофоры и знаки",
+      "serviceIds": [
+        "traffic"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-transport",
+      "organizationId": "org-demo-city",
+      "name": "Общественный транспорт",
+      "serviceIds": [
+        "transport"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-housing",
+      "organizationId": "org-demo-city",
+      "name": "Содержание домов",
+      "serviceIds": [
+        "housing"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-heating",
+      "organizationId": "org-demo-city",
+      "name": "Тепловые сети",
+      "serviceIds": [
+        "heating"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-drainage",
+      "organizationId": "org-demo-city",
+      "name": "Арыки и водоотведение",
+      "serviceIds": [
+        "drainage"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-water",
+      "organizationId": "org-demo-city",
+      "name": "Водоснабжение и канализация",
+      "serviceIds": [
+        "water"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-amenities",
+      "organizationId": "org-demo-city",
+      "name": "Дворы и парки",
+      "serviceIds": [
+        "amenities"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-greenery",
+      "organizationId": "org-demo-city",
+      "name": "Озеленение",
+      "serviceIds": [
+        "greenery"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-roads",
+      "organizationId": "org-demo-city",
+      "name": "Дороги и тротуары",
+      "serviceIds": [
+        "roads"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-lighting",
+      "organizationId": "org-demo-city",
+      "name": "Уличное освещение",
+      "serviceIds": [
+        "lighting"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-cleaning",
+      "organizationId": "org-demo-city",
+      "name": "Уборка улиц",
+      "serviceIds": [
+        "cleaning"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-waste",
+      "organizationId": "org-demo-city",
+      "name": "Вывоз мусора",
+      "serviceIds": [
+        "waste"
+      ]
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "department-demo-coordination",
+      "organizationId": "org-demo-city",
+      "name": "Координация",
+      "serviceIds": []
+    }
+  ],
+  "positions": [
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-technician",
+      "name": "Техник"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-road",
+      "name": "Дорожный рабочий"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-landscaper",
+      "name": "Озеленитель"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-plumber",
+      "name": "Слесарь"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-driver",
+      "name": "Водитель"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-electrician",
+      "name": "Электромонтёр"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-worker",
+      "name": "Рабочий городской службы"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-admin",
+      "name": "Администратор системы"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-manager",
+      "name": "Руководитель службы"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "position-demo-dispatcher",
+      "name": "Диспетчер"
+    }
+  ],
+  "staff": [
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-traffic",
+      "fullName": "Исполнитель · светофоры и знаки",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-traffic",
+      "positionId": "position-demo-electrician",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-transport",
+      "fullName": "Исполнитель · общественный транспорт",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-transport",
+      "positionId": "position-demo-driver",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-housing",
+      "fullName": "Исполнитель · содержание домов",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-housing",
+      "positionId": "position-demo-technician",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-heating",
+      "fullName": "Исполнитель · тепловые сети",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-heating",
+      "positionId": "position-demo-plumber",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-drainage",
+      "fullName": "Исполнитель · арыки и водоотведение",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-drainage",
+      "positionId": "position-demo-plumber",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-water",
+      "fullName": "Исполнитель · водоснабжение и канализация",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-water",
+      "positionId": "position-demo-plumber",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-amenities",
+      "fullName": "Исполнитель · дворы и парки",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-amenities",
+      "positionId": "position-demo-worker",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-greenery",
+      "fullName": "Исполнитель · озеленение",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-greenery",
+      "positionId": "position-demo-landscaper",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-roads",
+      "fullName": "Исполнитель · дороги и тротуары",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-roads",
+      "positionId": "position-demo-road",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-lighting",
+      "fullName": "Исполнитель · уличное освещение",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-lighting",
+      "positionId": "position-demo-electrician",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-cleaning",
+      "fullName": "Исполнитель · уборка улиц",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-cleaning",
+      "positionId": "position-demo-worker",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-waste",
+      "fullName": "Исполнитель · вывоз мусора",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-waste",
+      "positionId": "position-demo-worker",
+      "role": "crew"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-admin",
+      "fullName": "Администратор учебной системы",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-coordination",
+      "positionId": "position-demo-admin",
+      "role": "admin"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-manager",
+      "fullName": "Руководитель учебной службы",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-coordination",
+      "positionId": "position-demo-manager",
+      "role": "manager"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T02:52:19.952Z",
+      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "id": "staff-demo-dispatcher",
+      "fullName": "Диспетчер учебной службы",
+      "organizationId": "org-demo-city",
+      "departmentId": "department-demo-coordination",
+      "positionId": "position-demo-dispatcher",
+      "role": "dispatcher"
+    }
+  ]
+}

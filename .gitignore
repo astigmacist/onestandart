@@ -1,0 +1,45 @@
+node_modules/
+dist/
+data/*.sqlite*
+.env
+.DS_Store
+
+dist-mobile/
+android/.gradle/
+android/app/build/
+android/local.properties
+ios/App/Pods/
+
+dist-portable/
+
+# Local runtime data and generated release/QA artifacts
+/data/
+/releases/
+/docs/qa/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Local environment and signing material
+.env.*
+!.env.example
+!apps/web/.env.portable
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+
+# Native build output and local metadata
+android/build/
+ios/App/build/
+ios/DerivedData/
+**/xcuserdata/
+android/app/src/main/res/xml/config [0-9]*.xml
+ios/App/App/config [0-9]*.xml
+
+/.local-backups/
