@@ -4,7 +4,7 @@ import { dirname } from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { services, type AppState, type AuditEvent, type Role } from '../../../packages/domain/src/index.ts';
 
-export type Table = 'reports' | 'incidents' | 'tasks' | 'assets' | 'events' | 'cases' | 'dependencies' | 'observations' | 'simulations' | 'plans' | 'organizations' | 'departments' | 'positions' | 'staff';
+export type Table = 'reports' | 'incidents' | 'tasks' | 'assets' | 'events' | 'cases' | 'dependencies' | 'observations' | 'simulations' | 'plans' | 'organizations' | 'departments' | 'positions' | 'staff' | 'wastePoints' | 'wasteVehicles' | 'wasteCollections' | 'vehicleLocations' | 'budgets' | 'expenses';
 export class Store {
   readonly db: DatabaseSync;
   constructor(path: string) {
@@ -12,7 +12,7 @@ export class Store {
     this.db = new DatabaseSync(path);
     this.db.exec('PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON; PRAGMA busy_timeout=3000;');
     this.db.exec(`CREATE TABLE IF NOT EXISTS metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);`);
-    for (const table of ['reports','incidents','tasks','assets','events','cases','dependencies','observations','simulations','plans','organizations','departments','positions','staff']) {
+    for (const table of ['reports','incidents','tasks','assets','events','cases','dependencies','observations','simulations','plans','organizations','departments','positions','staff','wastePoints','wasteVehicles','wasteCollections','vehicleLocations','budgets','expenses']) {
       this.db.exec(`CREATE TABLE IF NOT EXISTS ${table} (id TEXT PRIMARY KEY, data TEXT NOT NULL CHECK(json_valid(data)));`);
     }
   }
@@ -39,7 +39,7 @@ export class Store {
     return this.put('events',{id:randomUUID(),entityId,action,actor,details,...identity,createdAt:new Date().toISOString()});
   }
   state(): AppState {
-    return {mode:'demo',services,reports:this.all('reports'),incidents:this.all('incidents'),tasks:this.all('tasks'),assets:this.all('assets'),events:this.all('events'),cases:this.all('cases'),dependencies:this.all('dependencies'),observations:this.all('observations'),simulations:this.all('simulations'),plans:this.all('plans'),organizations:this.all('organizations'),departments:this.all('departments'),positions:this.all('positions'),staff:this.all('staff')};
+    return {mode:'demo',services,reports:this.all('reports'),incidents:this.all('incidents'),tasks:this.all('tasks'),assets:this.all('assets'),events:this.all('events'),cases:this.all('cases'),dependencies:this.all('dependencies'),observations:this.all('observations'),simulations:this.all('simulations'),plans:this.all('plans'),organizations:this.all('organizations'),departments:this.all('departments'),positions:this.all('positions'),staff:this.all('staff'),wastePoints:this.all('wastePoints'),wasteVehicles:this.all('wasteVehicles'),wasteCollections:this.all('wasteCollections'),vehicleLocations:this.all('vehicleLocations'),budgets:this.all('budgets'),expenses:this.all('expenses')};
   }
   close() { this.db.close(); }
 }

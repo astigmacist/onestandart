@@ -71,7 +71,7 @@
       "lng": 65.5052,
       "service": "lighting",
       "id": "report-new-3",
-      "createdAt": "2026-12-05T02:28:19.950Z",
+      "createdAt": "2026-12-05T07:41:10.196Z",
       "status": "new",
       "incidentId": null,
       "analysis": {
@@ -96,7 +96,7 @@
       "lng": 65.5142,
       "service": "drainage",
       "id": "report-new-2",
-      "createdAt": "2026-12-05T02:40:19.950Z",
+      "createdAt": "2026-12-05T07:53:10.196Z",
       "status": "new",
       "incidentId": null,
       "analysis": {
@@ -121,7 +121,7 @@
       "lng": 65.4871,
       "service": "waste",
       "id": "report-new-1",
-      "createdAt": "2026-12-05T02:52:19.950Z",
+      "createdAt": "2026-12-05T08:05:10.196Z",
       "status": "new",
       "incidentId": null,
       "analysis": {
@@ -148,7 +148,7 @@
       "service": "drainage",
       "status": "linked",
       "incidentId": "incident-8",
-      "createdAt": "2026-12-04T17:52:19.950Z",
+      "createdAt": "2026-12-04T23:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "drainage",
@@ -167,7 +167,7 @@
       "service": "water",
       "status": "linked",
       "incidentId": "incident-7",
-      "createdAt": "2026-12-04T18:52:19.950Z",
+      "createdAt": "2026-12-05T00:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "water",
@@ -186,7 +186,7 @@
       "service": "amenities",
       "status": "linked",
       "incidentId": "incident-6",
-      "createdAt": "2026-12-04T19:52:19.950Z",
+      "createdAt": "2026-12-05T01:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "amenities",
@@ -205,7 +205,7 @@
       "service": "greenery",
       "status": "linked",
       "incidentId": "incident-5",
-      "createdAt": "2026-12-04T20:52:19.950Z",
+      "createdAt": "2026-12-05T02:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "greenery",
@@ -224,7 +224,7 @@
       "service": "roads",
       "status": "linked",
       "incidentId": "incident-4",
-      "createdAt": "2026-12-04T21:52:19.950Z",
+      "createdAt": "2026-12-05T03:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "roads",
@@ -243,7 +243,7 @@
       "service": "lighting",
       "status": "linked",
       "incidentId": "incident-3",
-      "createdAt": "2026-12-04T22:52:19.950Z",
+      "createdAt": "2026-12-05T04:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "lighting",
@@ -262,7 +262,7 @@
       "service": "cleaning",
       "status": "linked",
       "incidentId": "incident-2",
-      "createdAt": "2026-12-04T23:52:19.950Z",
+      "createdAt": "2026-12-05T05:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "cleaning",
@@ -281,7 +281,7 @@
       "service": "waste",
       "status": "linked",
       "incidentId": "incident-1",
-      "createdAt": "2026-12-05T00:52:19.950Z",
+      "createdAt": "2026-12-05T06:05:10.196Z",
       "analysis": {
         "provider": "rules",
         "service": "waste",
@@ -303,8 +303,8 @@
       "priority": "high",
       "status": "open",
       "assetId": "asset-8",
-      "createdAt": "2026-12-04T17:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-04T23:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-7",
@@ -317,8 +317,8 @@
       "priority": "normal",
       "status": "open",
       "assetId": "asset-7",
-      "createdAt": "2026-12-04T18:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T00:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-6",
@@ -331,8 +331,8 @@
       "priority": "normal",
       "status": "open",
       "assetId": "asset-6",
-      "createdAt": "2026-12-04T19:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T01:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-5",
@@ -345,8 +345,8 @@
       "priority": "normal",
       "status": "open",
       "assetId": "asset-5",
-      "createdAt": "2026-12-04T20:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T02:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-4",
@@ -359,8 +359,8 @@
       "priority": "normal",
       "status": "resolved",
       "assetId": "asset-4",
-      "createdAt": "2026-12-04T21:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T03:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-3",
@@ -373,8 +373,8 @@
       "priority": "high",
       "status": "open",
       "assetId": "asset-3",
-      "createdAt": "2026-12-04T22:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T04:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-2",
@@ -387,8 +387,8 @@
       "priority": "normal",
       "status": "open",
       "assetId": "asset-2",
-      "createdAt": "2026-12-04T23:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T05:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "incident-1",
@@ -401,8 +401,8 @@
       "priority": "normal",
       "status": "open",
       "assetId": "asset-1",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     }
   ],
   "tasks": [
@@ -414,8 +414,8 @@
       "assignee": "Бригада «Жарық»",
       "status": "in_progress",
       "completionNote": "",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "task-5",
@@ -425,8 +425,8 @@
       "assignee": "Бригада «Қала»",
       "status": "assigned",
       "completionNote": "",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "task-4",
@@ -436,8 +436,8 @@
       "assignee": "Бригада «Тазалық»",
       "status": "closed",
       "completionNote": "Учебный отчёт: работы завершены, объект проверен исполнителем.",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "task-3",
@@ -447,8 +447,8 @@
       "assignee": "Бригада «Жарық»",
       "status": "review",
       "completionNote": "Учебный отчёт: работы завершены, объект проверен исполнителем.",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "task-2",
@@ -458,8 +458,8 @@
       "assignee": "Бригада «Қала»",
       "status": "in_progress",
       "completionNote": "",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "task-1",
@@ -469,11 +469,31 @@
       "assignee": "Бригада «Тазалық»",
       "status": "assigned",
       "completionNote": "",
-      "createdAt": "2026-12-05T00:52:19.950Z",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "createdAt": "2026-12-05T06:05:10.196Z",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     }
   ],
   "assets": [
+    {
+      "id": "asset-waste-dump",
+      "name": "Место скопления отходов · 03",
+      "service": "waste",
+      "address": "Учебный участок у улицы Жибек Жолы, Кызылорда",
+      "lat": 44.853,
+      "lng": 65.482,
+      "status": "attention",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
+    },
+    {
+      "id": "asset-waste-containers",
+      "name": "Контейнерная площадка · 02",
+      "service": "waste",
+      "address": "Учебная площадка у улицы Толе би, Кызылорда",
+      "lat": 44.837,
+      "lng": 65.502,
+      "status": "normal",
+      "updatedAt": "2026-12-05T08:05:10.196Z"
+    },
     {
       "id": "asset-12",
       "name": "Светофор · 12",
@@ -482,7 +502,7 @@
       "lat": 44.8639,
       "lng": 65.514,
       "status": "normal",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-11",
@@ -492,7 +512,7 @@
       "lat": 44.862,
       "lng": 65.505,
       "status": "normal",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-10",
@@ -502,7 +522,7 @@
       "lat": 44.8601,
       "lng": 65.496,
       "status": "normal",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-9",
@@ -512,7 +532,7 @@
       "lat": 44.858200000000004,
       "lng": 65.487,
       "status": "normal",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-8",
@@ -522,7 +542,7 @@
       "lat": 44.856300000000005,
       "lng": 65.514,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-7",
@@ -532,7 +552,7 @@
       "lat": 44.854400000000005,
       "lng": 65.505,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-6",
@@ -542,7 +562,7 @@
       "lat": 44.852500000000006,
       "lng": 65.496,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-5",
@@ -552,7 +572,7 @@
       "lat": 44.8506,
       "lng": 65.487,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-4",
@@ -562,7 +582,7 @@
       "lat": 44.8487,
       "lng": 65.514,
       "status": "normal",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-3",
@@ -572,7 +592,7 @@
       "lat": 44.8468,
       "lng": 65.505,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-2",
@@ -582,7 +602,7 @@
       "lat": 44.8449,
       "lng": 65.496,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     },
     {
       "id": "asset-1",
@@ -592,25 +612,25 @@
       "lat": 44.843,
       "lng": 65.487,
       "status": "attention",
-      "updatedAt": "2026-12-05T02:52:19.950Z"
+      "updatedAt": "2026-12-05T08:05:10.196Z"
     }
   ],
   "events": [
     {
-      "id": "51c36b61-8b51-45fc-ac22-086db9287715",
+      "id": "d193389c-3ee3-42ce-b573-441f2140e4ea",
       "entityId": "ecosystem",
       "action": "demo.ecosystem.seeded",
       "actor": "manager",
       "details": "Добавлены учебные связи модулей, зависимости объектов и план обслуживания.",
-      "createdAt": "2026-12-05T02:52:19.952Z"
+      "createdAt": "2026-12-05T08:05:10.217Z"
     },
     {
-      "id": "c60cdf06-4125-4854-8380-ab67f2c259c0",
+      "id": "c0a893bf-888f-431c-b688-062db9b79b00",
       "entityId": "seed",
       "action": "demo.seeded",
       "actor": "manager",
       "details": "Создан учебный набор. Объекты, обращения и бригады вымышлены.",
-      "createdAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z"
     }
   ],
   "cases": [
@@ -623,8 +643,8 @@
       "description": "Учебный дефект: осмотреть оборудование и принять результат ремонта через общий процесс заданий.",
       "priority": "normal",
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.951Z",
-      "updatedAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z",
+      "updatedAt": "2026-12-05T08:05:10.210Z"
     },
     {
       "id": "case-demo-order",
@@ -635,8 +655,8 @@
       "description": "Учебный осмотр: подтвердить опасное место, обозначить временный проход и связать действия с работами водоотведения.",
       "priority": "high",
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.951Z",
-      "updatedAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z",
+      "updatedAt": "2026-12-05T08:05:10.210Z"
     },
     {
       "id": "case-demo-emergencies",
@@ -647,8 +667,8 @@
       "description": "Учебный сценарий: проверить водоотведение и обеспечить безопасный проход. Оповещения в реальные службы не отправляются.",
       "priority": "high",
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.951Z",
-      "updatedAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z",
+      "updatedAt": "2026-12-05T08:05:10.210Z"
     }
   ],
   "dependencies": [
@@ -658,7 +678,7 @@
       "toAssetId": "asset-10",
       "relation": "supplies",
       "note": "Учебная связь водоснабжения жилого дома.",
-      "createdAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z"
     },
     {
       "id": "dependency-demo-2",
@@ -666,7 +686,7 @@
       "toAssetId": "asset-11",
       "relation": "access",
       "note": "Учебная связь: доступ к остановке проходит через участок дороги.",
-      "createdAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z"
     },
     {
       "id": "dependency-demo-1",
@@ -674,7 +694,7 @@
       "toAssetId": "asset-4",
       "relation": "drains",
       "note": "Учебная связь: состояние водоотведения связано с доступностью участка дороги.",
-      "createdAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z"
     }
   ],
   "observations": [],
@@ -686,19 +706,19 @@
       "assetId": "asset-9",
       "service": "heating",
       "assignee": "Учебная бригада «Жылу»",
-      "dueAt": "2026-12-05T01:52:19.952Z",
+      "dueAt": "2026-12-05T07:05:10.210Z",
       "intervalDays": 7,
       "status": "active",
       "lastTaskId": null,
-      "createdAt": "2026-12-05T02:52:19.951Z",
-      "updatedAt": "2026-12-05T02:52:19.951Z"
+      "createdAt": "2026-12-05T08:05:10.210Z",
+      "updatedAt": "2026-12-05T08:05:10.210Z"
     }
   ],
   "organizations": [
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "org-demo-city",
       "name": "Учебная городская служба"
     }
@@ -706,8 +726,8 @@
   "departments": [
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-traffic",
       "organizationId": "org-demo-city",
       "name": "Светофоры и знаки",
@@ -717,8 +737,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-transport",
       "organizationId": "org-demo-city",
       "name": "Общественный транспорт",
@@ -728,8 +748,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-housing",
       "organizationId": "org-demo-city",
       "name": "Содержание домов",
@@ -739,8 +759,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-heating",
       "organizationId": "org-demo-city",
       "name": "Тепловые сети",
@@ -750,8 +770,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-drainage",
       "organizationId": "org-demo-city",
       "name": "Арыки и водоотведение",
@@ -761,8 +781,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-water",
       "organizationId": "org-demo-city",
       "name": "Водоснабжение и канализация",
@@ -772,8 +792,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-amenities",
       "organizationId": "org-demo-city",
       "name": "Дворы и парки",
@@ -783,8 +803,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-greenery",
       "organizationId": "org-demo-city",
       "name": "Озеленение",
@@ -794,8 +814,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-roads",
       "organizationId": "org-demo-city",
       "name": "Дороги и тротуары",
@@ -805,8 +825,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-lighting",
       "organizationId": "org-demo-city",
       "name": "Уличное освещение",
@@ -816,8 +836,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-cleaning",
       "organizationId": "org-demo-city",
       "name": "Уборка улиц",
@@ -827,8 +847,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-waste",
       "organizationId": "org-demo-city",
       "name": "Вывоз мусора",
@@ -838,8 +858,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "department-demo-coordination",
       "organizationId": "org-demo-city",
       "name": "Координация",
@@ -849,71 +869,71 @@
   "positions": [
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-technician",
       "name": "Техник"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-road",
       "name": "Дорожный рабочий"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-landscaper",
       "name": "Озеленитель"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-plumber",
       "name": "Слесарь"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-driver",
       "name": "Водитель"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-electrician",
       "name": "Электромонтёр"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-worker",
       "name": "Рабочий городской службы"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-admin",
       "name": "Администратор системы"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-manager",
       "name": "Руководитель службы"
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "position-demo-dispatcher",
       "name": "Диспетчер"
     }
@@ -921,8 +941,8 @@
   "staff": [
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-traffic",
       "fullName": "Исполнитель · светофоры и знаки",
       "organizationId": "org-demo-city",
@@ -932,8 +952,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-transport",
       "fullName": "Исполнитель · общественный транспорт",
       "organizationId": "org-demo-city",
@@ -943,8 +963,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-housing",
       "fullName": "Исполнитель · содержание домов",
       "organizationId": "org-demo-city",
@@ -954,8 +974,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-heating",
       "fullName": "Исполнитель · тепловые сети",
       "organizationId": "org-demo-city",
@@ -965,8 +985,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-drainage",
       "fullName": "Исполнитель · арыки и водоотведение",
       "organizationId": "org-demo-city",
@@ -976,8 +996,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-water",
       "fullName": "Исполнитель · водоснабжение и канализация",
       "organizationId": "org-demo-city",
@@ -987,8 +1007,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-amenities",
       "fullName": "Исполнитель · дворы и парки",
       "organizationId": "org-demo-city",
@@ -998,8 +1018,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-greenery",
       "fullName": "Исполнитель · озеленение",
       "organizationId": "org-demo-city",
@@ -1009,8 +1029,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-roads",
       "fullName": "Исполнитель · дороги и тротуары",
       "organizationId": "org-demo-city",
@@ -1020,8 +1040,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-lighting",
       "fullName": "Исполнитель · уличное освещение",
       "organizationId": "org-demo-city",
@@ -1031,8 +1051,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-cleaning",
       "fullName": "Исполнитель · уборка улиц",
       "organizationId": "org-demo-city",
@@ -1042,8 +1062,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-waste",
       "fullName": "Исполнитель · вывоз мусора",
       "organizationId": "org-demo-city",
@@ -1053,8 +1073,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-admin",
       "fullName": "Администратор учебной системы",
       "organizationId": "org-demo-city",
@@ -1064,8 +1084,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-manager",
       "fullName": "Руководитель учебной службы",
       "organizationId": "org-demo-city",
@@ -1075,8 +1095,8 @@
     },
     {
       "status": "active",
-      "createdAt": "2026-12-05T02:52:19.952Z",
-      "updatedAt": "2026-12-05T02:52:19.952Z",
+      "createdAt": "2026-12-05T08:05:10.217Z",
+      "updatedAt": "2026-12-05T08:05:10.217Z",
       "id": "staff-demo-dispatcher",
       "fullName": "Диспетчер учебной службы",
       "organizationId": "org-demo-city",
@@ -1084,5 +1104,65 @@
       "positionId": "position-demo-dispatcher",
       "role": "dispatcher"
     }
-  ]
+  ],
+  "wastePoints": [
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T08:05:10.221Z",
+      "updatedAt": "2026-12-05T08:05:10.221Z",
+      "id": "waste-point-asset-waste-dump",
+      "assetId": "asset-waste-dump",
+      "code": "WST-003",
+      "qrToken": "waste_demo_asset-waste-dump",
+      "kind": "dump",
+      "containerCount": 0,
+      "scheduleNote": "Учебная площадка. График уточняет диспетчер."
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T08:05:10.221Z",
+      "updatedAt": "2026-12-05T08:05:10.221Z",
+      "id": "waste-point-asset-waste-containers",
+      "assetId": "asset-waste-containers",
+      "code": "WST-002",
+      "qrToken": "waste_demo_asset-waste-containers",
+      "kind": "containers",
+      "containerCount": 4,
+      "scheduleNote": "Учебная площадка. График уточняет диспетчер."
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T08:05:10.221Z",
+      "updatedAt": "2026-12-05T08:05:10.221Z",
+      "id": "waste-point-asset-1",
+      "assetId": "asset-1",
+      "code": "WST-001",
+      "qrToken": "waste_demo_asset-1",
+      "kind": "containers",
+      "containerCount": 4,
+      "scheduleNote": "Учебная площадка. График уточняет диспетчер."
+    }
+  ],
+  "wasteVehicles": [
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T08:05:10.221Z",
+      "updatedAt": "2026-12-05T08:05:10.221Z",
+      "id": "vehicle-demo-2",
+      "name": "Учебный мусоровоз 02",
+      "plate": "DEMO-02"
+    },
+    {
+      "status": "active",
+      "createdAt": "2026-12-05T08:05:10.221Z",
+      "updatedAt": "2026-12-05T08:05:10.221Z",
+      "id": "vehicle-demo-1",
+      "name": "Учебный мусоровоз 01",
+      "plate": "DEMO-01"
+    }
+  ],
+  "wasteCollections": [],
+  "vehicleLocations": [],
+  "budgets": [],
+  "expenses": []
 }

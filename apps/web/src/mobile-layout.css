@@ -1,0 +1,112 @@
+/* Let controls and content shrink inside the existing layout; keep scrolling local
+   to genuine tables, tab bars and maps rather than clipping the whole page. */
+.app-shell .panel,
+.app-shell .content-toolbar,
+.app-shell .filter-group,
+.app-shell .page-heading > *,
+.modal .form-stack,
+.modal .form-pair > *,
+.modal .modal-head > h2 {
+  min-width: 0;
+}
+.modal .modal-head > h2 { overflow-wrap: anywhere; }
+.modal .modal-head > .icon-button { flex-shrink: 0; }
+.modal .form-stack select,
+.modal .standalone-field select { max-width: 100%; }
+.app-shell .organization-head > div,
+.app-shell .department-row > div,
+.app-shell .position-row > div,
+.modal .member-detail-heading > div { min-width: 0; overflow-wrap: anywhere; }
+.app-shell .permission-table-wrap { max-width: 100%; overscroll-behavior-x: contain; }
+.app-shell .status-tabs,
+.app-shell .module-tabs,
+.app-shell .team-tabs { max-width: 100%; overscroll-behavior-x: contain; }
+
+@media (max-width: 760px) {
+  .app-shell .topbar { padding-inline: max(14px, env(safe-area-inset-left)); }
+  .app-shell .mobile-menu { flex-shrink: 0; }
+  .app-shell .topbar-actions { flex: 1; justify-content: flex-end; }
+  .app-shell .demo-pill { flex-shrink: 0; }
+  .app-shell .profile-switch { flex: 0 1 220px; max-width: 220px; }
+  .app-shell .profile-switch > svg { flex-shrink: 0; }
+  .app-shell .profile-label { flex: 1; }
+  .app-shell .page-heading .outline-chip { max-width: 100%; flex-wrap: wrap; }
+  .app-shell .main-content { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+  .app-shell .filter-group { flex-wrap: wrap; }
+  .app-shell .content-toolbar .filter-group > .search-box { flex-basis: 100%; }
+  .app-shell .search-box input,
+  .app-shell .work-queue-filters select,
+  .app-shell .plan-filter select,
+  .app-shell .team-status-filter select,
+  .app-shell .reports-primary-filters > select { font-size: 16px; }
+  .app-shell .search-box { min-height: 44px; }
+  .app-shell .team-toolbar .search-box input { width: 100%; font-size: 16px; }
+  .app-shell .team-status-filter { flex: 0 0 125px; }
+  .app-shell .team-status-filter select { width: 100%; min-height: 44px; }
+  .app-shell .team-member-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .app-shell .team-member-role { overflow-wrap: anywhere; max-width: 110px; }
+  .app-shell .department-row,
+  .app-shell .position-row { gap: 12px; }
+  .app-shell .department-row > .icon-button,
+  .app-shell .position-row > .icon-button { flex-shrink: 0; }
+  .app-shell .task-assignee,
+  .modal .task-assignee { flex-wrap: wrap; }
+  .app-shell .task-assignee > span:not(.mini-avatar),
+  .modal .task-assignee > span:not(.mini-avatar) { flex: 1; }
+  .app-shell .task-assignee .assignment-link,
+  .modal .task-assignee .assignment-link { margin-left: 0; }
+  .app-shell .text-button,
+  .modal .text-button { min-height: 40px; align-items: center; }
+  .modal,
+  .modal.wide { max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); }
+  .modal .modal-body { min-width: 0; }
+  .modal .form-actions { flex-wrap: wrap; }
+  .modal .form-actions > .button { min-width: 0; }
+  .modal .detail-title,
+  .modal .body-copy,
+  .modal .field-hint,
+  .modal .timeline-item { overflow-wrap: anywhere; }
+  .modal .member-facts > div { grid-template-columns: minmax(80px, 110px) minmax(0, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .app-shell .main-content { padding-inline: 14px; }
+  .app-shell .topbar { padding-inline: 10px; gap: 6px; }
+  .app-shell .topbar-actions { gap: 8px; }
+  .app-shell .profile-switch { flex-basis: 195px; gap: 7px; }
+  .app-shell .profile-label strong { font-size: 12px; }
+  .app-shell .page-heading > .button { width: 100%; }
+  .app-shell .page-heading > .outline-chip { font-size: 12px; }
+  .app-shell .work-queue-filters { gap: 9px; }
+  .app-shell .work-queue-filters > select,
+  .app-shell .work-queue-filters .filter-select select { padding-inline: 9px; }
+  .app-shell .filter-result-line { align-items: flex-start; flex-wrap: wrap; gap: 4px 12px; }
+  .modal .modal-head { padding: 15px 16px; gap: 12px; }
+  .modal .modal-head h2 { font-size: 18px; }
+  .modal .modal-body { padding: 18px 16px; }
+  .modal .form-pair { grid-template-columns: minmax(0, 1fr); }
+  .modal .form-actions > .button { flex: 1 1 100%; }
+  .modal .report-wizard-actions { flex-wrap: wrap; }
+  .modal .report-wizard-actions .button { flex: 1; min-width: 0; }
+  .modal .member-facts > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .modal .detail-actions > .button { flex: 1 1 100%; }
+  .modal .task-progress { gap: 5px; }
+  .modal .task-progress li { min-width: 0; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 360px) {
+  .app-shell .profile-switch { flex-basis: 170px; }
+  .app-shell .metric-grid { gap: 9px; }
+  .app-shell .metric-card { padding: 13px 12px; }
+  .app-shell .metric-top { gap: 5px; }
+  .app-shell .team-toolbar { flex-wrap: wrap; }
+  .app-shell .team-toolbar .search-box { flex: 1 1 100%; max-width: none; }
+  .app-shell .team-status-filter { flex-basis: 100%; }
+  .app-shell .team-unit { padding-left: 0; }
+}
+
+@media (max-height: 500px) and (max-width: 900px) {
+  .modal,
+  .modal.wide { max-height: calc(100dvh - 16px); }
+  .modal .modal-head { padding-block: 11px; }
+}

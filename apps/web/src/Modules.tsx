@@ -9,6 +9,7 @@ import type {Mutate} from './Forms';
 import SpotlightCard from './components/reactbits/SpotlightCard';
 import {cityNowLocalInput,cityLocalInputToIso} from './time';
 import './module-operations.css';
+import {WasteWorkspace} from './WasteWorkspace';
 
 export const moduleNames:Record<ModuleId,string>={order:'Безопасность и порядок',emergencies:'Чрезвычайные ситуации',construction:'Строительство и ремонт'};
 export const assetStatusNames:Record<Asset['status'],string>={normal:'В норме',attention:'Требует внимания',maintenance:'На обслуживании'};
@@ -21,20 +22,21 @@ function ErrorText({error}:{error:string}){return error?<p className="form-error
 function EmptyModule({children}:{children:ReactNode}){return <div className="empty-state"><Layers size={28}/><p>{children}</p></div>;}
 function AssetSelect({state,value,name='assetId',label='Городской объект',onChange}:{state:AppState;value?:string;name?:string;label?:string;onChange?:(id:string)=>void}){return <label>{label}<select name={name} defaultValue={onChange?undefined:value||state.assets[0]?.id} value={onChange?value:undefined} onChange={onChange?e=>onChange(e.target.value):undefined} required>{state.assets.map(a=><option value={a.id} key={a.id}>{a.name}</option>)}</select></label>;}
 
-export function EcosystemWorkspace(props:Context & {openReports:()=>void}){
- const [active,setActive]=useState<WorkspaceModule>('all');
+export function EcosystemWorkspace(props:Context & {openReports:()=>void;staffId?:string;initialPointCode?:string;onPointCodeConsumed?:()=>void;initialServiceSection?:'waste'|'plans'}){
+ const [active,setActive]=useState<WorkspaceModule>(props.initialPointCode||props.initialServiceSection?'services':'all');
+ const [serviceSection,setServiceSection]=useState<'waste'|'plans'>(props.initialServiceSection||'waste');
  const {state,openAsset}=props;
  const tabs:[WorkspaceModule,string][]=[['services','Городские службы'],['order','Порядок'],['emergencies','ЧС'],['construction','Строительство'],['digital','Цифровая модель']];
  return <>
   <div className="page-heading"><h1>{active==='all'?'Модули':active==='digital'?'Цифровая модель':active==='services'?'Городские службы':moduleNames[active]}</h1>{active!=='all'&&<button className="button secondary" onClick={()=>setActive('all')}>Все модули</button>}</div>
   {active!=='all'&&<nav className="module-tabs" aria-label="Модули экосистемы">{tabs.map(([id,name])=><button key={id} aria-current={active===id?'page':undefined} className={active===id?'active':''} onClick={()=>setActive(id)}>{name}</button>)}</nav>}
   {active==='all'?<><div className="ecosystem-grid">
-   <ModuleCard name="Городские службы" icon={Building2} detail="Обращения и плановое обслуживание." count={ruCount(state.plans.length,'план обслуживания','плана обслуживания','планов обслуживания')} onClick={()=>setActive('services')}/>
+   <ModuleCard name="Городские службы" icon={Building2} detail="Вывоз мусора, обращения и обслуживание." count={ruCount(state.plans.length,'план обслуживания','плана обслуживания','планов обслуживания')} onClick={()=>setActive('services')}/>
    <ModuleCard name={moduleNames.order} icon={Shield} detail={descriptions.order} count={ruCount(state.cases.filter(c=>c.module==='order'&&c.status!=='resolved').length,'открытая ситуация','открытые ситуации','открытых ситуаций')} onClick={()=>setActive('order')}/>
    <ModuleCard name={moduleNames.emergencies} icon={Siren} detail={descriptions.emergencies} count={ruCount(state.cases.filter(c=>c.module==='emergencies'&&c.status!=='resolved').length,'учебное событие','учебных события','учебных событий')} onClick={()=>setActive('emergencies')}/>
    <ModuleCard name={moduleNames.construction} icon={Construction} detail={descriptions.construction} count={ruCount(state.cases.filter(c=>c.module==='construction'&&c.status!=='resolved').length,'открытый дефект','открытых дефекта','открытых дефектов')} onClick={()=>setActive('construction')}/>
    <ModuleCard name="Цифровая модель" icon={Network} detail="Объекты, наблюдения и связи." count={`${ruCount(state.assets.length,'объект','объекта','объектов')} · ${ruCount(state.dependencies.length,'связь','связи','связей')}`} onClick={()=>setActive('digital')}/>
-  </div></>:active==='services'?<><div className="service-entry"><div><h2>Обращения</h2></div>{['resident','dispatcher','manager'].includes(props.role)&&<button className="button secondary" onClick={props.openReports}>Открыть обращения</button>}</div><PlansWorkspace {...props}/></>:active==='digital'?<AssetRegistry state={state} openAsset={openAsset}/>:<CaseWorkspace {...props} module={active} key={active}/>}
+  </div></>:active==='services'?<><div className="segmented service-sections" aria-label="Раздел городской службы"><button className={serviceSection==='waste'?'selected':''} onClick={()=>setServiceSection('waste')}>Вывоз мусора</button><button className={serviceSection==='plans'?'selected':''} onClick={()=>setServiceSection('plans')}>Обслуживание</button></div>{serviceSection==='waste'?<WasteWorkspace {...props}/>:<PlansWorkspace {...props}/>}</>:active==='digital'?<AssetRegistry state={state} openAsset={openAsset}/>:<CaseWorkspace {...props} module={active} key={active}/>}
  </>;
 }
 function ModuleCard({name,icon:Icon,detail,count,onClick}:{name:string;icon:typeof Building2;detail:string;count:string;onClick:()=>void}){return <SpotlightCard className="module-spotlight"><button className="ecosystem-card" onClick={onClick}><span className="module-icon"><Icon size={25}/></span><h2>{name}</h2><p>{detail}</p><span className="module-card-footer">{count}<span>Открыть</span></span></button></SpotlightCard>;}

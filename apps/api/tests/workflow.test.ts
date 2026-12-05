@@ -71,7 +71,7 @@ test('rule triage matches bilingual categories and excludes distant, different, 
 
 test('seed initializes once, contains all service families and asset state follows verified closure',async t=>{
  const app=createApp({dbPath:':memory:',serveStatic:false});t.after(()=>app.close());
- const state=(await app.inject('/api/state')).json();assert.equal(state.services.length,12);assert.equal(state.assets.length,12);assert.equal(state.incidents.length,8);
+ const state=(await app.inject('/api/state')).json();assert.equal(state.services.length,12);assert.equal(state.assets.length,14);assert.equal(state.incidents.length,8);
  const task=state.tasks.find((row:any)=>row.status==='review');
  assert.equal((await app.inject({method:'PATCH',url:`/api/tasks/${task.id}`,headers:dispatcher,payload:{status:'closed'}})).statusCode,200);
  const after=(await app.inject('/api/state')).json();const incident=after.incidents.find((row:any)=>row.id===task.incidentId);assert.equal(incident.status,'resolved');assert.equal(after.assets.find((row:any)=>row.id===incident.assetId).status,'normal');

@@ -8,6 +8,8 @@ export function seed(store:Store) {
  const titles=['Переполнены контейнеры','Уборка пешеходной аллеи','Не работают три фонаря','Повреждение тротуара','Требуется полив деревьев','Повреждена скамейка','Сообщение об утечке воды','Засор арыка возле перехода'];
  store.transaction(()=>{
   services.forEach((service,i)=>store.put<Asset>('assets',{id:`asset-${i+1}`,name:`${names[i]} · ${String(i+1).padStart(2,'0')}`,service:service.id,address:`Учебный объект ${i+1}, Кызылорда`,lat:44.843+i*0.0019,lng:65.487+(i%4)*0.009,status:i<8?'attention':'normal',updatedAt:stamp()}));
+  store.put<Asset>('assets',{id:'asset-waste-containers',name:'Контейнерная площадка · 02',service:'waste',address:'Учебная площадка у улицы Толе би, Кызылорда',lat:44.837,lng:65.502,status:'normal',updatedAt:stamp()});
+  store.put<Asset>('assets',{id:'asset-waste-dump',name:'Место скопления отходов · 03',service:'waste',address:'Учебный участок у улицы Жибек Жолы, Кызылорда',lat:44.853,lng:65.482,status:'attention',updatedAt:stamp()});
   const statuses:TaskStatus[]=['assigned','in_progress','review','closed','assigned','in_progress'];
   titles.forEach((title,i)=>{
    const asset=store.get<Asset>('assets',`asset-${i+1}`)!;

@@ -9,7 +9,7 @@ const base=['reports','incidents','tasks','assets','events','cases','dependencie
 function v2(state:AppState){return JSON.stringify({version:2,rows:Object.fromEntries(base.map(table=>[table,Object.fromEntries(state[table].slice().reverse().map(row=>[row.id,row]))]))});}
 test('portable v2 upgrades in place once, preserves all working records and survives a second client',async()=>{
  const initial=await seed();let saved=v2(initial);const storage={getItem:()=>saved,setItem:(_key:string,value:string)=>{saved=value}};
- const first=createPortableClient(initial,storage),upgraded=await first.request<AppState>('/state','resident');assert.equal(JSON.parse(saved).version,3);
+ const first=createPortableClient(initial,storage),upgraded=await first.request<AppState>('/state','resident');assert.equal(JSON.parse(saved).version,5);
  for(const table of base)assert.deepEqual(upgraded[table],initial[table]);assert.equal(upgraded.staff.length,15);
  const created=await first.request<{organization:{id:string}}>('/organizations','admin','POST',{name:'Учебная организация устройства'},'staff-demo-admin');
  const second=createPortableClient(initial,storage),again=await second.request<AppState>('/state','manager');

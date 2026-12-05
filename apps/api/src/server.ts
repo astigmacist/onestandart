@@ -4,7 +4,7 @@ import {createApp} from './app.ts';
 const root=fileURLToPath(new URL('../../../',import.meta.url));
 const host=process.env.ONE_STANDART_HOST||'127.0.0.1';
 if(!['127.0.0.1','localhost','::1'].includes(host)||process.env.NODE_ENV==='production') {
- console.error('One Standart 0.3 — локальный демо-сервер. Публичный запуск требует настоящей аутентификации и настройки доступа.');
+ console.error('One Standart 0.5 — локальный демо-сервер. Публичный запуск требует настоящей аутентификации и настройки доступа.');
  process.exit(1);
 }
 const port=Number(process.env.ONE_STANDART_PORT||4311);

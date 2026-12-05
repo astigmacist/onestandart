@@ -3,3 +3,6 @@
 *.sh text eol=lf
 *.command text eol=lf
 **/gradlew text eol=lf
+
+# Preserve upstream license text, including its final blank line.
+apps/web/public/licenses/*.txt whitespace=-blank-at-eof

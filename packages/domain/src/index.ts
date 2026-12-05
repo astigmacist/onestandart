@@ -16,7 +16,27 @@ export interface Incident {id:string;title:string;description:string;address:str
 export interface Task {id:string;incidentId:string|null;planId?:string;assetId?:string;scheduledFor?:string;scheduleAdvancedAt?:string;title:string;service:ServiceId;assignee:string;assigneeId?:string;organizationId?:string;departmentId?:string;status:TaskStatus;completionNote:string;reviewNote?:string;returnNote?:string;dueAt?:string|null;createdAt:string;updatedAt:string}
 export interface Asset {id:string;name:string;service:ServiceId;address:string;lat:number;lng:number;status:'normal'|'attention'|'maintenance';updatedAt:string}
 export interface AuditEvent {id:string;entityId:string;action:string;actor:Role;actorId?:string;actorName?:string;details:string;createdAt:string}
-export interface AppState {mode:'demo';reports:Report[];incidents:Incident[];tasks:Task[];assets:Asset[];events:AuditEvent[];services:typeof services;cases:ModuleCase[];dependencies:AssetDependency[];observations:AssetObservation[];simulations:Simulation[];plans:MaintenancePlan[];organizations:Organization[];departments:Department[];positions:Position[];staff:StaffMember[]}
+export interface AppState {mode:'demo';reports:Report[];incidents:Incident[];tasks:Task[];assets:Asset[];events:AuditEvent[];services:typeof services;cases:ModuleCase[];dependencies:AssetDependency[];observations:AssetObservation[];simulations:Simulation[];plans:MaintenancePlan[];organizations:Organization[];departments:Department[];positions:Position[];staff:StaffMember[];wastePoints:WastePoint[];wasteVehicles:WasteVehicle[];wasteCollections:WasteCollection[];vehicleLocations:VehicleLocation[];budgets:Budget[];expenses:WorkExpense[]}
+
+export interface GpsFix {lat:number;lng:number;accuracy:number;capturedAt:string}
+export interface WastePoint {id:string;assetId:string;code:string;qrToken:string;kind:'containers'|'dump';containerCount:number;scheduleNote:string;status:'active'|'inactive';createdAt:string;updatedAt:string}
+export interface WasteVehicle {id:string;name:string;plate:string;status:'active'|'inactive';createdAt:string;updatedAt:string}
+/** A receipt records what a crew reported; acceptance of a related task stays a dispatcher action. */
+export interface WasteCollection {id:string;requestId:string;pointId:string;vehicleId:string;actorId:string;pointName:string;pointCode:string;address:string;vehicleName:string;vehiclePlate:string;actorName:string;outcome:'collected'|'partial'|'blocked';note:string;taskId:string|null;createdAt:string;gps?:GpsFix;gpsMissingReason?:string;distanceMeters?:number}
+export interface VehicleLocation {id:string;vehicleId:string;actorId:string;actorName:string;vehicleName:string;vehiclePlate:string;gps:GpsFix;createdAt:string;collectionId?:string}
+
+/** Monetary amounts are integer whole Kazakhstan tenge; this is approval accounting, not bank payment data. */
+export interface Budget {id:string;service:ServiceId;year:number;allocatedKzt:number;createdById:string;createdByName:string;createdAt:string;updatedAt:string}
+export const expenseCategoryLabels={labor:'Работа сотрудников',materials:'Материалы',fuel:'Топливо',contractor:'Подрядчик',other:'Прочие затраты'} as const;
+export const expenseStatusLabels={draft:'Черновик',submitted:'На согласовании',approved:'Согласовано',rejected:'Возвращено'} as const;
+export interface WorkExpense {id:string;taskId:string;budgetId:string;service:ServiceId;taskTitle:string;category:keyof typeof expenseCategoryLabels;description:string;reference:string;amountKzt:number;status:keyof typeof expenseStatusLabels;createdById:string;createdByName:string;createdAt:string;updatedAt:string;submittedAt?:string;submissionId?:string;reviewedAt?:string;reviewedById?:string;reviewedByName?:string;reviewNote?:string}
+export function budgetTotals(state:Pick<AppState,'budgets'|'expenses'>,budgetId:string){
+ const allocatedKzt=state.budgets.find(item=>item.id===budgetId)?.allocatedKzt||0;
+ const expenses=state.expenses.filter(item=>item.budgetId===budgetId);
+ const submittedKzt=expenses.filter(item=>item.status==='submitted').reduce((sum,item)=>sum+item.amountKzt,0);
+ const approvedKzt=expenses.filter(item=>item.status==='approved').reduce((sum,item)=>sum+item.amountKzt,0);
+ return {allocatedKzt,submittedKzt,approvedKzt,availableKzt:allocatedKzt-submittedKzt-approvedKzt};
+}
 
 export type ModuleId = 'order' | 'emergencies' | 'construction';
 export interface ModuleCase {
@@ -50,14 +70,16 @@ export const permissionLabels={
  'reports.create':'Создание обращений','incidents.manage':'Обработка инцидентов',
  'tasks.assign':'Назначение заданий','tasks.execute':'Выполнение назначенных заданий','tasks.review':'Приёмка и возврат заданий',
  'cases.manage':'Ведение карточек модулей','assets.observe':'Наблюдения объектов','dependencies.manage':'Изменение связей объектов',
- 'simulations.run':'Учебные сценарии','plans.manage':'Плановое обслуживание','directory.read':'Просмотр команды','directory.manage':'Изменение команды и структуры'
+ 'simulations.run':'Учебные сценарии','plans.manage':'Плановое обслуживание','directory.read':'Просмотр команды','directory.manage':'Изменение команды и структуры',
+ 'waste.manage':'Контейнерные площадки и мусоровозы','waste.collect':'Подтверждение вывоза и координаты мусоровоза',
+ 'finance.manage':'Лимиты и согласование затрат','finance.record':'Подготовка затрат по заданиям'
 } as const;
 export type Permission = keyof typeof permissionLabels;
 export const rolePermissions:Record<Role,readonly Permission[]>={
  resident:['reports.create'],
- dispatcher:['reports.create','incidents.manage','tasks.assign','tasks.review','cases.manage','assets.observe','dependencies.manage','simulations.run','plans.manage','directory.read'],
- crew:['tasks.execute','directory.read'],
- manager:['simulations.run','directory.read'],
+ dispatcher:['reports.create','incidents.manage','tasks.assign','tasks.review','cases.manage','assets.observe','dependencies.manage','simulations.run','plans.manage','directory.read','waste.manage','finance.record'],
+ crew:['tasks.execute','directory.read','waste.collect','finance.record'],
+ manager:['simulations.run','directory.read','finance.manage'],
  admin:['directory.read','directory.manage']
 };
 export function hasPermission(role:Role,permission:Permission):boolean{return Object.hasOwn(rolePermissions,role)&&rolePermissions[role].includes(permission);}

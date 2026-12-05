@@ -5,6 +5,8 @@ import type {Store} from '../../../api/src/store.ts';
 import {registerCoreRoutes} from '../../../api/src/core.ts';
 import {registerEcosystemRoutes} from '../../../api/src/ecosystem.ts';
 import {registerDirectoryRoutes} from '../../../api/src/directory.ts';
+import {registerWasteRoutes} from '../../../api/src/waste.ts';
+import {registerFinanceRoutes} from '../../../api/src/finance.ts';
 import {actor} from '../../../api/src/access.ts';
 import type {AppState,Role} from '../../../../packages/domain/src/index.ts';
 import {BrowserStore,type StoragePort} from './BrowserStore.ts';
@@ -24,6 +26,8 @@ export function createPortableClient(seed:AppState,storage:StoragePort){
  registerCoreRoutes(facade as unknown as FastifyInstance,store as unknown as Store);
  registerEcosystemRoutes(facade as unknown as FastifyInstance,store as unknown as Store);
  registerDirectoryRoutes(facade as unknown as FastifyInstance,store as unknown as Store);
+ registerWasteRoutes(facade as unknown as FastifyInstance,store as unknown as Store);
+ registerFinanceRoutes(facade as unknown as FastifyInstance,store as unknown as Store);
  return {
   async request<T>(path:string,role:Role,method='GET',body?:unknown,staffId?:string):Promise<T>{
    store.reload();

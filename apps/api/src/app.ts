@@ -10,6 +10,8 @@ import {seedEcosystem,registerEcosystemRoutes} from './ecosystem.ts';
 import {registerCoreRoutes} from './core.ts';
 import {seedDirectory,registerDirectoryRoutes} from './directory.ts';
 import {actor} from './access.ts';
+import {seedWaste,registerWasteRoutes} from './waste.ts';
+import {registerFinanceRoutes} from './finance.ts';
 
 const root=fileURLToPath(new URL('../../../',import.meta.url));
 function fail(statusCode:number,message:string):never {throw Object.assign(new Error(message),{statusCode});}
@@ -17,7 +19,7 @@ export interface AppOptions {dbPath?:string;seed?:boolean;serveStatic?:boolean}
 export function createApp(options:AppOptions={}) {
  const app=Fastify({logger:false,bodyLimit:16384,ajv:{customOptions:{coerceTypes:false,removeAdditional:false}}});
  const store=new Store(options.dbPath||resolve(root,'data/one-standart.sqlite'));
- if(options.seed!==false){seed(store);seedEcosystem(store);seedDirectory(store);}
+ if(options.seed!==false){seed(store);seedEcosystem(store);seedDirectory(store);seedWaste(store);}
  app.addHook('onClose',async()=>store.close());
  app.addHook('onRequest',async(request,reply)=>{
   reply.header('Cache-Control','no-store');
@@ -33,6 +35,8 @@ export function createApp(options:AppOptions={}) {
  registerCoreRoutes(app,store);
  registerEcosystemRoutes(app,store);
  registerDirectoryRoutes(app,store);
+ registerWasteRoutes(app,store);
+ registerFinanceRoutes(app,store);
  const dist=resolve(root,'dist');
  if(options.serveStatic!==false&&existsSync(resolve(dist,'index.html'))) {
   app.register(fastifyStatic,{root:dist,prefix:'/',wildcard:false});

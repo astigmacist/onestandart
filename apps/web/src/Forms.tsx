@@ -5,7 +5,8 @@ import {services,serviceName,formatDate,priorityNames,roleNames} from './data';
 import {Modal,TaskBadge} from './ui';
 import {moduleNames} from './Modules';
 import {AssignmentEditor,AssignmentSelect,eligibleAssignees} from './AssignmentSelect';
-import {reportStage,reportStageNames,taskIsOverdue} from './task-queries';
+import {taskIsOverdue} from './task-queries';
+import {complaintStage as reportStage,complaintStageNames as reportStageNames} from './report-queries';
 import {cityLocalInputToIso} from './time';
 function useMounted(){const mounted=useRef(true);useEffect(()=>{mounted.current=true;return()=>{mounted.current=false}},[]);return mounted;}
 export type Mutate=(path:string,method:string,body:unknown,message:string)=>Promise<unknown>;

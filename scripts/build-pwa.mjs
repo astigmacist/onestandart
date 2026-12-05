@@ -1,11 +1,12 @@
 import {readFile,writeFile,readdir,mkdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {createHash} from 'node:crypto';
 const root=resolve(import.meta.dirname,process.argv[2]||'../dist');
 const html=await readFile(resolve(root,'index.html'),'utf8');
 for(const path of ['app','demo']){await mkdir(resolve(root,path),{recursive:true});await writeFile(resolve(root,path,'index.html'),html);}
 const assets=(await readdir(resolve(root,'assets'))).filter(x=>/\.(js|css)$/.test(x)).map(x=>'/assets/'+x);
 const fonts=(await readdir(resolve(root,'fonts'))).map(x=>'/fonts/'+x);
-const version='one-standart-'+assets.join('-').replace(/[^a-zA-Z0-9]/g,'').slice(-50);
+const version='one-standart-'+createHash('sha256').update(html+assets.join('\n')).digest('hex').slice(0,20);
 const shell=['/','/app','/demo','/manifest.webmanifest','/icon.svg','/icons/icon-192.png','/icons/icon-512.png',...assets,...fonts];
 const script=`const CACHE=${JSON.stringify(version)},SHELL=${JSON.stringify(shell)};
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL))));
